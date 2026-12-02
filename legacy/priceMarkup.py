@@ -13,10 +13,10 @@ class Get_Markup:
         self.file_path = self.script_dir / "COMMENTS.txt"
 
         # load comments from txt file and append to comments[]
-        with open(self.file_path, 'a+') as filehandle:
+        with open(self.file_path, 'r') as filehandle:
             for line in filehandle:
                 # keeps from '\n' added to list
-                currentComment = line[:-1]
+                currentComment = line.rstrip('\n')
                 self.comments.append(currentComment)
 
     def the_markup(self):
