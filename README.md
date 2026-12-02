@@ -26,6 +26,10 @@ This project demonstrates the development of a practical business utility, from 
 - **Tkinter / ttk** – Desktop graphical user interface.
 - **Decimal** – Accurate financial calculations.
 
+## Demo
+
+[![App Demo](https://img.youtube.com/vi/RMxEmKzjkGg/hqdefault.jpg)](https://youtu.be/RMxEmKzjkGg) 
+
 ## Project Structure
 
 ```text
