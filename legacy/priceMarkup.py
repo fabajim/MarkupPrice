@@ -55,7 +55,7 @@ class Get_Markup:
         """User can leave a note"""
         add_note = input("\nEnter a message:\n")
         now = datetime.now()
-        dt_string = now.strftime("%d/%m/%Y %H:%M:%S")
+        dt_string = now.strftime("%m/%d/%Y %H:%M:%S")
 
         # add note to comments[] with a time stamp
         self.comments.append(dt_string)
