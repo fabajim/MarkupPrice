@@ -72,7 +72,7 @@ class Get_Markup:
     def clear_comments(self):
         """Admin User can delete comments"""
         n = len(self.comments) + 1
-        del self.comments[1:n]
+        del self.comments[0:n]
         self.save_comments()
 
     def save_comments(self):
